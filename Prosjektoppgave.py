@@ -1,11 +1,11 @@
 """
 I denne oppgaven ønsker jeg å undersøke hvordan ulike faktorindekser presterer i forhold til markedsindeksen (her også bare kalt indeks).
-Faktorindeksen som jeg ønsker å titte nærmere på er kvalitet, verdi og momentum. 
+Faktorindeksene som jeg ønsker å titte nærmere på er kvalitet, verdi og momentum. 
 Formålet er å finne ut om disse faktorindeksene har slått markedsindeksen over tid,
 både absolutt avkastning og risikojustert avkastning. 
 Alle indeksene jeg har benyttet meg av er MSCI indekser. 
 
-1.	Først så skal jeg plotte alle indeksene inn i ett linje diagram. 
+1.	Først så skal jeg plotte alle indeksene inn i ett linjediagram. 
 
 2.	Lager en funksjon for å beregne annualisert avkastning. 
 
